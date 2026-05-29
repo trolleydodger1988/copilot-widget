@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "type": "command",
+        "windows": "powershell -NoProfile -File .github/hooks/scripts/terminal-output-guard.ps1",
+        "command": "pwsh -NoProfile -File .github/hooks/scripts/terminal-output-guard.ps1",
+        "timeout": 10
+      }
+    ]
+  }
+}
